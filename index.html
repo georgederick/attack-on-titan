@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#1b1226">
+<title>Além das Muralhas</title>
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="tulip" viewBox="0 0 40 96">
+    <path d="M20 36V94" stroke="#4aa54f" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M20 94C5 82 3 60 9 46c5 16 9 28 11 38z" fill="#3e9446"/>
+    <path d="M20 94c15-10 19-30 13-44-4 14-9 26-13 36z" fill="#4aa54f"/>
+    <path d="M7 12c0 18 6 27 13 27s13-9 13-27c-4 4-8 1-13-6-5 7-9 10-13 6z" fill="var(--c)"/>
+    <path d="M20 6c-4 9-6 22 0 33 6-11 4-24 0-33z" fill="#fff" opacity=".24"/>
+  </symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></symbol>
+</svg>
+
+<canvas id="c"></canvas>
+<div id="hud">
+  <div id="hearts"></div>
+  <div id="sub"></div>
+  <div id="hint">Segure a tela para lançar o cabo</div>
+</div>
+<div id="flash"></div>
+<div id="cut"><img src="assets/silhouette.png" alt=""></div>
+<div id="slash"></div>
+<div id="atk">Toque para atacar</div>
+
+<section id="start" class="scr">
+  <img class="emb" id="emb1" alt="Emblema" src="assets/emblem.png">
+  <h1>Além das Muralhas</h1>
+  <p>Voe pelo campo de tulipas, colete cada coração e descubra o que eu guardei pra te dizer.</p>
+  <button id="go">Começar</button>
+  <small>Segure a tela para lançar o cabo. Solte para planar.</small>
+  <div class="row" aria-hidden="true">
+    <svg style="--c:#ff5fa2;--d:0s"><use href="#tulip"/></svg><svg style="--c:#ffd23c;--d:-.7s"><use href="#tulip"/></svg><svg style="--c:#a24bff;--d:-1.3s"><use href="#tulip"/></svg><svg style="--c:#ff6f61;--d:-.3s"><use href="#tulip"/></svg><svg style="--c:#fff1f4;--d:-1.9s"><use href="#tulip"/></svg><svg style="--c:#ff3d8b;--d:-1s"><use href="#tulip"/></svg>
+  </div>
+</section>
+
+<section id="end" class="scr off">
+  <div class="wrap">
+    <img class="emb rv" id="emb2" style="--d:.2s" alt="" src="assets/emblem.png">
+    <div class="big rv" style="--d:.6s">Te amo</div>
+    <p class="rv" style="--d:1.6s">Eu sei que talvez você ache cedo. Eu também fiquei com medo disso e guardei essas palavras por um tempinho. Mas uma hora ou outra eu ia te falar, e essa hora chegou.</p>
+    <p class="rv lead" style="--d:3.4s">Porque te amo nunca é só te amo. Pra mim, é tudo isso:</p>
+    <ul>
+      <li class="rv" style="--d:4.8s">É escolher você, hoje e de novo amanhã.</li>
+      <li class="rv" style="--d:6.2s">É paz e frio na barriga, os dois juntos.</li>
+      <li class="rv" style="--d:7.6s">É a saudade que aperta e o sorriso que vem quando seu nome aparece na tela.</li>
+      <li class="rv" style="--d:9.2s">É te querer feliz, mesmo nos dias em que a felicidade não passa por mim.</li>
+      <li class="rv" style="--d:10.8s">É paciência, é cuidado, é ficar.</li>
+      <li class="rv" style="--d:12.2s">É admirar quem você é e quem você está se tornando.</li>
+      <li class="rv" style="--d:13.6s">É encontrar casa em alguém.</li>
+    </ul>
+    <p class="rv" style="--d:15.4s">Você é a coisa mais linda que existe, por fora e principalmente por dentro. E eu queria que você soubesse disso do jeito mais sincero que eu sei.</p>
+    <p class="sg rv" style="--d:17.4s">Te amo, gatona.</p>
+    <p class="sg2 rv" style="--d:18.8s">Muitãooooooooooo <svg class="hh"><use href="#heart"/></svg></p>
+    <div class="row rv" style="--d:19.6s" aria-hidden="true">
+      <svg style="--c:#ff5fa2;--d:0s"><use href="#tulip"/></svg><svg style="--c:#ffd23c;--d:-.7s"><use href="#tulip"/></svg><svg style="--c:#a24bff;--d:-1.3s"><use href="#tulip"/></svg><svg style="--c:#ff6f61;--d:-.3s"><use href="#tulip"/></svg><svg style="--c:#fff1f4;--d:-1.9s"><use href="#tulip"/></svg><svg style="--c:#ff3d8b;--d:-1s"><use href="#tulip"/></svg>
+    </div>
+    <button id="again" class="rv" style="--d:20.4s">Voar de novo</button>
+  </div>
+</section>
+
+<script src="assets.js"></script>
+<script src="lib/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
