@@ -8,7 +8,7 @@ let _s=20261208;const rnd=()=>{_s|=0;_s=_s+0x6D2B79F5|0;let t=Math.imul(_s^_s>>>
 const DBG=location.hash.indexOf('dbg')>=0;
 
 /* ---------- textos de cada coração ---------- */
-const TX=["Você deixa qualquer dia mais leve.","O seu sorriso é o meu lugar favorito.","Eu torço por cada sonho seu.","Com você, até o silêncio é bom.","Que sorte a minha ter você por perto.","O seu abraço é a minha paz.","Você é a primeira pessoa em quem eu penso.","Tem uma coisa que eu guardei pra te dizer..."];
+const TX=["Você deixa qualquer dia meu muito mais feliz.","O seu sorriso é a coisa mais linda desse mundo.","Eu torço por cada sonho seu.","Com você, até o silêncio é bomkkk.","Que sorte a minha ter você conhecido alguém tão incrivel.","É a mulher mais maravilhosa de todasss.","Você é a primeira pessoa em quem eu penso.","Tem uma coisa que eu guardei pra te dizer..."];
 const COLS=[0xff4fa3,0x35e0ff,0xffe14d,0xb46bff,0xff5a5a,0x5cff9d,0xff9a3d,0x6aa8ff];
 const HP='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z';
 
